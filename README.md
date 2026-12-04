@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Azra 👋
 
-<!--
-**azraatopcu/azraatopcu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Student of **International Information Systems Management** at the University of Bamberg 🇩🇪  
+Interested in where business, technology and people meet.
 
-Here are some ideas to get you started:
+### 🔭 Currently
+- Learning programming in **C** (Introduction to Computer Science)
+- Founder & Editor-in-Chief of **Ach Soo!**, a student magazine
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌍 Languages
+Turkish (native) · German · English
+
+### 📫 Contact
+[LinkedIn]([LINKEDIN_LINKIN](https://www.linkedin.com/in/azra-nur-top%C3%A7u) · azratopcu66@gmail.com
