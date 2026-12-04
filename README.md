@@ -11,4 +11,4 @@ Interested in where business, technology and people meet.
 Turkish (native) · German · English
 
 ### 📫 Contact
-[LinkedIn]([LINKEDIN_LINKIN](https://www.linkedin.com/in/azra-nur-top%C3%A7u) · azratopcu66@gmail.com
+[LinkedIn]([LINKEDIN_LINKIN](www.linkedin.com/in/azra-nur-topçu-873a4728b/) · azratopcu66@gmail.com
